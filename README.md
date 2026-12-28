@@ -1,112 +1,82 @@
-# Olá! Eu sou Ivan Esteves 👋
+<h1 align="center">Olá! Eu sou Ivan Esteves 👋</h1>
 
-### Desenvolvedor de Software | Automação | Integrações | Sistemas de Atendimento
-
-Sou desenvolvedor de software, estudante de Engenharia de Software e entusiasta de tecnologia. Gosto de transformar problemas operacionais em soluções eficientes por meio de programação, automação e integração de sistemas.
-
-Atualmente, trabalho com desenvolvimento de soluções para **URA (Unidade de Resposta Audível), automação de atendimento, chatbots e integrações entre sistemas**.
-
-Tenho experiência tanto no desenvolvimento de aplicações quanto na administração, configuração e integração de serviços e infraestrutura.
+<p align="center">
+  <strong>Desenvolvedor de Software · URA · Automação · Integrações</strong><br>
+  São Paulo, Brasil
+</p>
 
 ---
 
 ## 🚀 Sobre mim
 
-- 💻 Desenvolvedor de software com experiência em desenvolvimento de URA.
-- ☎️ Atuação com Asterisk, CPqD e tecnologias de telefonia.
-- 🤖 Desenvolvimento e integração de chatbots para WhatsApp.
-- 🔗 Integrações com APIs REST e serviços externos.
-- ⚙️ Automação de processos utilizando n8n.
-- 🗄️ Experiência com bancos de dados relacionais e SQL.
-- 🐧 Administração de ambientes Linux e Windows Server.
-- 🎓 Estudante de Engenharia de Software, buscando aprofundar conhecimentos em arquitetura, engenharia e desenvolvimento de sistemas.
+Sou desenvolvedor de software e estudante de Engenharia de Software. Gosto de transformar problemas operacionais em soluções eficientes com programação, automação e integração de sistemas.
 
-Meu objetivo é desenvolver soluções cada vez mais robustas, escaláveis e eficientes, unindo conhecimento técnico, criatividade e experiência prática.
+Hoje desenvolvo soluções para **URA (Unidade de Resposta Audível), chatbots e integrações entre sistemas**, e também administro e configuro os serviços e a infraestrutura por trás delas.
 
----
+## 💡 Áreas de atuação
+
+| Área | O que faço |
+| --- | --- |
+| ☎️ **URA e telefonia** | Fluxos de atendimento com Asterisk e CPqD |
+| 🤖 **Chatbots** | Automação de atendimento via WhatsApp |
+| 🔗 **Integrações** | APIs REST, webhooks e serviços externos |
+| ⚙️ **Automação** | Workflows e processos com n8n |
+| 🧩 **Back-end** | Desenvolvimento em PHP e manipulação de dados |
+| 🗄️ **Banco de dados** | Modelagem relacional, consultas e otimização em SQL |
+| 🐧 **Infraestrutura** | Administração de Linux e Windows Server |
 
 ## 🛠️ Tecnologias e ferramentas
 
-### Linguagens de programação
+**Linguagens**
 
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
 
+**Desenvolvimento web**
 
-\
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
+**Telefonia, automação e integrações**
 
-### Desenvolvimento Web
+![Asterisk](https://img.shields.io/badge/Asterisk-F68F1E?style=for-the-badge&logo=asterisk&logoColor=white)
+![CPqD](https://img.shields.io/badge/CPqD-005CA9?style=for-the-badge)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge)
 
+**Infraestrutura**
 
-\
-
-
-### Automação e Integrações
-
-
-
-\
-
-
-### Banco de dados e infraestrutura
-
-
-
-
-\
-
-
----
-
-## 💡 Principais áreas de atuação
-
-| Área                   | Atuação                                          |
-| ---------------------- | ------------------------------------------------ |
-| Desenvolvimento de URA | Fluxos de atendimento, integrações e telefonia   |
-| Chatbots               | Automação de atendimento via WhatsApp            |
-| Integrações            | APIs REST, webhooks e comunicação entre sistemas |
-| Automação              | Workflows e processos com n8n                    |
-| Backend                | Desenvolvimento com PHP e manipulação de dados   |
-| Banco de dados         | SQL, consultas, otimização e integração          |
-| Infraestrutura         | Linux, Windows Server e serviços                 |
-
----
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=for-the-badge)
 
 ## 📂 Projetos em destaque
 
-Alguns projetos disponíveis no meu GitHub:
+| Projeto | Descrição | Stack |
+| --- | --- | --- |
+| [**Pokédex**](https://github.com/iqnozes/pokeapi) | Busca, paginação e favoritos consumindo a PokéAPI | React |
+| [**API de Produtos**](https://github.com/iqnozes/front-end) | CRUD de produtos com rotas REST | Node.js, Express |
+| [**Pet Spot**](https://github.com/iqnozes/petspot) | Site com inscrição por e-mail e página de FAQ | PHP, Bootstrap |
+| [**Notas de CSS**](https://github.com/iqnozes/NotesCSS) | Anotações sobre utilidades de CSS | CSS |
 
-- [NotesCSS](https://github.com/iqnozes/NotesCSS) — Coleção de anotações e utilitários CSS.
-- [pokeapi](https://github.com/iqnozes/pokeapi) — Projeto de integração com a API de Pokémon.
-- [all-in-one](https://github.com/iqnozes/all-in-one) — Projeto utilizando SCSS.
-- [front-end](https://github.com/iqnozes/front-end) — Portfólio de desenvolvimento Front-End.
-- [petspot](https://github.com/iqnozes/petspot) — Projeto desenvolvido em PHP.
-- [Tamagotchi](https://github.com/iqnozes/Tamagotchi) — Projeto de Tamagotchi desenvolvido em Python.
+## 📊 Atividade no GitHub
 
----
-
-## 📊 Estatísticas do GitHub
-
-\<div align="center">   \<img height="165em" src="[https://github-readme-stats.vercel.app/api?username=iqnozes&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true](https://github-readme-stats.vercel.app/api?username=iqnozes\&show_icons=true\&theme=tokyonight\&include_all_commits=true\&count_private=true)"/>   \<img height="165em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=iqnozes&layout=compact&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=iqnozes\&layout=compact\&theme=tokyonight)"/> \</div>
-
-\<div align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=iqnozes&theme=tokyonight](https://github-readme-streak-stats.herokuapp.com/?user=iqnozes\&theme=tokyonight)" alt="GitHub Streak"/> \</div>
-
----
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=iqnozes&theme=tokyonight&locale=pt_BR" alt="Sequência de contribuições no GitHub" />
+</p>
 
 ## 🎯 Atualmente
 
-- Aprofundando meus conhecimentos em Engenharia de Software.
-- Desenvolvendo soluções de automação e integração de sistemas.
-- Explorando novas tecnologias para otimizar processos de atendimento.
-- Evoluindo minhas habilidades em arquitetura e desenvolvimento de software.
+- 📚 Aprofundando conhecimentos em Engenharia de Software e arquitetura
+- 🔧 Desenvolvendo soluções de automação e integração
+- 🔍 Explorando novas tecnologias para otimizar o atendimento
 
 ---
 
-\<div align="center">
-
-### "Transformando ideias e problemas em soluções através da tecnologia."
-
-**Obrigado pela visita!** 🚀
-
-
-
-\</div>
+<p align="center">
+  <em>"Transformando ideias e problemas em soluções através da tecnologia."</em><br><br>
+  <strong>Obrigado pela visita!</strong> 🚀
+</p>
